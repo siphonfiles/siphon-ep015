@@ -154,7 +154,7 @@ def four_hours(ctx, t, d, source=None):
             text(ctx, hh, x, y - 60 if up else y + 90, col, a, align="center", face=MONO, size=40)
         _label(ctx, lab, x, (y - 120) if up else (y + 140), a, col if col != GREY else INK, 20,
                "center" if 0 < k < 1 else ("left" if k == 0 else "right"))
-    hrs = 4 * u + (5 / 60) * u
+    hrs = (245 / 60) * u
     text(ctx, f"{int(hrs)} h {int((hrs % 1) * 60):02d} min", W / 2, 840, INK, a * clamp(u * 2), align="center",
          face=MONO, size=56)
     _src(ctx, source, a)
@@ -213,9 +213,9 @@ def stable_split(ctx, t, d, source=None):
 
 def freeze_board(ctx, t, d, source=None):
     a = fade_io(t, d)
-    rows = [("TETHER · USDT", "1.567B+", "FROZEN · 37 MIN AFTER ARRIVAL", ICE),
-            ("CIRCLE · USDC", "823M", "ALL OF IT · BEFORE IT MOVED", ICE),
-            ("SWAPPED BEFORE THE FREEZE", "~786M", "INTO COINS NOBODY CAN FREEZE", RED)]
+    rows = [("TETHER · USDT", "$1.567B+", "FROZEN · 37 MIN AFTER ARRIVAL", ICE),
+            ("CIRCLE · USDC", "$823M", "ALL OF IT · BEFORE IT MOVED", ICE),
+            ("SWAPPED BEFORE THE FREEZE", "~$786M", "INTO COINS NOBODY CAN FREEZE", RED)]
     _label(ctx, "THE FIRST HOURS · USD", 220, 210, a, GREY, 22)
     for i, (who, amt, sub, col) in enumerate(rows):
         y = 280 + i * 210
@@ -223,7 +223,7 @@ def freeze_board(ctx, t, d, source=None):
         _box(ctx, 220, y, 1480, 170, col, a * q, 0.07, 2)
         _label(ctx, who, 260, y + 60, a * q, col, 24)
         _label(ctx, sub, 260, y + 120, a * q, GREY, 18)
-        text(ctx, "$" + amt, 1660, y + 112, col, a * q, align="right", face=MONO, size=78)
+        text(ctx, amt, 1660, y + 112, col, a * q, align="right", face=MONO, size=78)
     _src(ctx, source, a)
 
 
@@ -309,7 +309,7 @@ def coinjoin(ctx, t, d, source=None):
     rnd.shuffle(order)
     for j in range(12):
         y = 230 + j * 52
-        k = clamp(u * 2 - 1 - j * 0.03)
+        k = clamp((u * 2 - 1) * 1.6 - j * 0.02)
         if k <= 0:
             continue
         x = 1140 + (1680 - 1140) * k
