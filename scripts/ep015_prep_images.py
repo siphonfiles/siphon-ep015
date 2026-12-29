@@ -51,20 +51,23 @@ def lamp(im):
     return [int(cen[i][0]), int(cen[i][1]), rad, "flicker" if a > 3000 else "slow"]
 
 
+SKIP = {"run-5/r1_light_banknotes", "run-5/r4_frost_on_glass", "run-6/r1_light_banknotes_v2", "run-6/r4_frost_on_glass"}
+RENAME = {"r4_frost_on_glass_v2": "r4_frost_on_glass"}
 src = {}
 for run in sorted(glob.glob(os.path.join(R, "run-*")), key=lambda p: int(p.rsplit("-", 1)[1])):
     for f in sorted(os.listdir(run)):
-        if f.endswith(".png") and f[:-4] not in REJECT:
-            src[f[:-4]] = os.path.join(run, f)
+        k = f[:-4]
+        if f.endswith(".png") and k not in REJECT and os.path.basename(run) + "/" + k not in SKIP:
+            src[RENAME.get(k, k)] = (os.path.join(run, f), k)
 lights = {}
-for k, p in sorted(src.items()):
+for k, (p, orig) in sorted(src.items()):
     im = cv2.imread(p)
     for bx in SOFT.get(k, []):
         im = soften(im, bx)
     for bx in BLUR.get(k, []):
         im = blur(im, bx)
     cv2.imwrite(os.path.join(OUT, k + ".jpg"), im, [cv2.IMWRITE_JPEG_QUALITY, 92])
-    dp = os.path.join(R, "depth", k + "_depth.png")
+    dp = os.path.join(R, "depth", orig + "_depth.png")
     if os.path.exists(dp):
         d = cv2.imread(dp, cv2.IMREAD_UNCHANGED).astype(np.float32)
         d = cv2.resize(d / d.max() * 255, (1024, 576), interpolation=cv2.INTER_AREA)
