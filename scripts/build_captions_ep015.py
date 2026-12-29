@@ -1,7 +1,7 @@
-"""Build translated SRTs for ep. 014 from one-line-per-cue text files and check them.
+"""Build translated SRTs for ep. 015 from one-line-per-cue text files and check them.
 
-Input:  episodes/publish/captions014/<lang>.txt  (155 lines, same order as the English SRT)
-Output: episodes/publish/captions014/014-captions-<lang>.srt (same timings as 014-captions-en.srt)
+Input:  episodes/publish/captions015/<lang>.txt  (155 lines, same order as the English SRT)
+Output: episodes/publish/captions015/015-captions-<lang>.srt (same timings as 015-captions-en.srt)
 
 Checks (printed, non-zero exit on hard errors):
   - exactly as many non-empty lines as English cues
@@ -13,8 +13,8 @@ Checks (printed, non-zero exit on hard errors):
 import re, sys, pathlib, unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-DIR = ROOT / "episodes/publish/captions014"
-EN_SRT = ROOT / "episodes/publish/014-captions-en.srt"
+DIR = ROOT / "episodes/publish/captions015"
+EN_SRT = ROOT / "episodes/publish/015-captions-en.srt"
 
 blocks = EN_SRT.read_text().strip().split("\n\n")
 times = [b.split("\n")[1] for b in blocks]
@@ -36,7 +36,7 @@ for i, line in enumerate(en):
 if cur:
     groups.append(cur)
 
-NAMES = ["FTX", "Alameda", "Bankman-Fried", "Binance", "Anthropic", "Robinhood", "Ellison", "Wang", "Singh", "Salame", "Genesis", "Siphon Files"]
+NAMES = ["Binance", "XRP", "Solana", "Optimism", "Ethereum", "Tether", "Circle", "USDC", "FBI", "TraderTraitor", "Tron", "THORChain", "Tornado Cash", "Privacy Cash", "Elliptic", "Bitget", "Lookonchain", "Chainalysis", "Yi He", "Siphon Files"]
 TIME_MAP = {}
 NON_LATIN = {"ru", "ja", "ko", "hi"}
 
@@ -87,7 +87,7 @@ def build(lang):
         if cps > max(25, en_cps * 1.2):
             warns.append(f"cue {i+1} {cps:.0f} cps ({len(l)} chars / {dur[i]:.1f}s)")
     srt = "\n\n".join(f"{i+1}\n{times[i]}\n{lines[i]}" for i in range(N)) + "\n"
-    (DIR / f"014-captions-{lang}.srt").write_text(srt)
+    (DIR / f"015-captions-{lang}.srt").write_text(srt)
     return errs, warns
 
 if __name__ == "__main__":
