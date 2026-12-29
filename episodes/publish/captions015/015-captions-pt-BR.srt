@@ -1,0 +1,635 @@
+1
+00:00:00,600 --> 00:00:03,016
+Às 20:05 de 29 de outubro de 2026,
+
+2
+00:00:03,016 --> 00:00:10,091
+cinco carteiras dentro da maior corretora de cripto do mundo começaram a enviar dinheiro para fora.
+
+3
+00:00:10,451 --> 00:00:14,431
+Em quatro minutos, 233 milhões de XRP tinham sumido.
+
+4
+00:00:14,791 --> 00:00:17,905
+À meia-noite, o total era de cerca de US$ 6,3 bilhões.
+
+5
+00:00:17,905 --> 00:00:20,544
+O maior roubo de cripto já registrado.
+
+6
+00:00:20,544 --> 00:00:23,184
+Mais de 4 vezes o recorde anterior.
+
+7
+00:00:23,544 --> 00:00:26,670
+A Binance disse aos clientes que eles não perderiam um centavo.
+
+8
+00:00:26,670 --> 00:00:28,291
+E pagou a conta sozinha.
+
+9
+00:00:28,651 --> 00:00:30,861
+Mas US$ 6 bilhões não simplesmente evaporam.
+
+10
+00:00:30,861 --> 00:00:32,313
+Eles têm que ir para algum lugar.
+
+11
+00:00:32,673 --> 00:00:35,160
+Dois meses depois, parte deles ainda está se movendo.
+
+12
+00:00:35,160 --> 00:00:36,597
+Então, para onde foi o dinheiro?
+
+13
+00:00:36,957 --> 00:00:39,508
+Esta é a história desse dinheiro, salto por salto.
+
+14
+00:00:39,508 --> 00:00:42,233
+De uma entrevista de emprego falsa a uma fortuna congelada,
+
+15
+00:00:42,233 --> 00:00:44,552
+a uma pilha de bitcoin que ninguém tocou.
+
+16
+00:00:49,802 --> 00:00:51,668
+Não começou com uma fechadura arrombada.
+
+17
+00:00:51,668 --> 00:00:53,161
+Começou com uma oferta de emprego.
+
+18
+00:00:53,521 --> 00:00:56,278
+Na verdade, o primeiro alerta veio meses antes.
+
+19
+00:00:56,278 --> 00:00:58,231
+Em junho, outro engenheiro da Binance,
+
+20
+00:00:58,231 --> 00:01:01,850
+procurando uma ferramenta de programação com IA, baixou um instalador envenenado.
+
+21
+00:01:02,210 --> 00:01:03,195
+A segurança pegou.
+
+22
+00:01:03,195 --> 00:01:05,840
+Trocaram o notebook dele e mudaram as senhas.
+
+23
+00:01:05,840 --> 00:01:08,744
+Mas a equipe dele continuava na mira das mesmas pessoas.
+
+24
+00:01:09,104 --> 00:01:14,939
+Em setembro, um engenheiro da Binance foi abordado numa plataforma de empregos por alguém que se dizia diretor de projeto.
+
+25
+00:01:15,299 --> 00:01:18,203
+Houve uma entrevista por vídeo com uma recrutadora simpática.
+
+26
+00:01:18,203 --> 00:01:21,590
+Depois uma segunda, com o CEO de uma empresa que não existia.
+
+27
+00:01:21,950 --> 00:01:23,937
+No fim, ele recebeu um teste.
+
+28
+00:01:23,937 --> 00:01:26,544
+Baixe este projeto e execute. Ele executou.
+
+29
+00:01:26,544 --> 00:01:27,848
+No computador do trabalho.
+
+30
+00:01:28,208 --> 00:01:31,447
+O script de instalação trocou em silêncio uma das ferramentas dele por uma cópia.
+
+31
+00:01:31,447 --> 00:01:33,464
+A cópia ligava para casa, para os atacantes.
+
+32
+00:01:33,824 --> 00:01:36,242
+É uma ferramenta que programadores usam todo dia.
+
+33
+00:01:36,242 --> 00:01:37,682
+Ninguém olha para ela duas vezes.
+
+34
+00:01:38,042 --> 00:01:40,763
+A Binance diz que seu software de segurança nunca a viu.
+
+35
+00:01:41,123 --> 00:01:45,564
+Naquele ano, a Binance diz ter barrado 57 ataques que ligou à Coreia do Norte.
+
+36
+00:01:45,564 --> 00:01:46,808
+Este passou.
+
+37
+00:01:47,168 --> 00:01:49,524
+Em 20 de outubro, a partir daquele único notebook,
+
+38
+00:01:49,524 --> 00:01:54,172
+os atacantes usaram uma ferramenta interna de IA para tomar o controle de mais dois engenheiros.
+
+39
+00:01:54,532 --> 00:01:58,394
+Um deles tinha um token capaz de lançar software novo dentro do sistema de carteiras.
+
+40
+00:01:58,754 --> 00:02:00,293
+Nove dias depois, eles o usaram.
+
+41
+00:02:02,793 --> 00:02:06,950
+Na noite de 29 de outubro, os atacantes entraram no computador de um engenheiro,
+
+42
+00:02:06,950 --> 00:02:08,371
+lançaram o próprio programa
+
+43
+00:02:08,371 --> 00:02:11,739
+e o apontaram para o serviço que assina as transações da Binance.
+
+44
+00:02:12,099 --> 00:02:16,501
+Estavam dentro daquela máquina havia quase três horas antes da primeira moeda se mover.
+
+45
+00:02:16,861 --> 00:02:20,319
+Então as transferências começaram. Primeiro XRP.
+
+46
+00:02:20,319 --> 00:02:24,354
+Depois Solana, Optimism e 18.270 bitcoin.
+
+47
+00:02:24,714 --> 00:02:26,120
+Os alarmes da Binance dispararam.
+
+48
+00:02:26,120 --> 00:02:27,471
+Os saques foram interrompidos.
+
+49
+00:02:27,471 --> 00:02:28,931
+E o dinheiro continuava saindo.
+
+50
+00:02:29,291 --> 00:02:32,504
+Porque os atacantes tinham feito algo mais esperto do que roubar uma chave.
+
+51
+00:02:32,864 --> 00:02:34,544
+Usando um recurso recente do Ethereum,
+
+52
+00:02:34,544 --> 00:02:39,112
+eles tinham dado em silêncio ao próprio programa o direito de agir por uma das carteiras da Binance.
+
+53
+00:02:39,472 --> 00:02:43,122
+Pense numa chave reserva, cortada e escondida na própria blockchain.
+
+54
+00:02:43,122 --> 00:02:45,322
+Fechar a porta da frente não a removia.
+
+55
+00:02:45,682 --> 00:02:48,925
+Para montar isso, assinaram 50 transações seguidas.
+
+56
+00:02:48,925 --> 00:02:50,930
+Cada uma parecia trabalho de rotina.
+
+57
+00:02:51,290 --> 00:02:53,973
+E ninguém na Binance conseguia cancelá-la sozinho.
+
+58
+00:02:53,973 --> 00:02:56,320
+A carteira exigia a assinatura de várias partes.
+
+59
+00:02:56,320 --> 00:02:58,947
+Então a Binance teve que construir uma saída na hora.
+
+60
+00:02:59,307 --> 00:03:03,666
+A última transferência roubada foi concluída às 23:56.
+
+61
+00:03:03,666 --> 00:03:04,911
+2.962 ether.
+
+62
+00:03:05,271 --> 00:03:08,342
+Às 00:10, a chave reserva foi finalmente destruída.
+
+63
+00:03:08,342 --> 00:03:10,078
+Quatro horas depois do início.
+
+64
+00:03:12,578 --> 00:03:13,688
+Agora começava a corrida.
+
+65
+00:03:13,688 --> 00:03:17,018
+Mais da metade do que foi levado não era bitcoin nem ether.
+
+66
+00:03:17,018 --> 00:03:19,121
+Eram stablecoins. Dólares digitais.
+
+67
+00:03:19,481 --> 00:03:21,424
+E dólares digitais têm uma fraqueza.
+
+68
+00:03:21,424 --> 00:03:23,907
+As empresas que os emitem podem congelá-los.
+
+69
+00:03:24,267 --> 00:03:27,560
+A Tether congelou suas moedas 37 minutos depois que elas chegaram.
+
+70
+00:03:27,560 --> 00:03:29,017
+Mais de US$ 1,5 bilhão.
+
+71
+00:03:29,377 --> 00:03:35,682
+A Circle congelou todos os US$ 823 milhões em USDC antes de uma única moeda se mover.
+
+72
+00:03:36,042 --> 00:03:37,795
+Mas naqueles primeiros minutos,
+
+73
+00:03:37,795 --> 00:03:44,158
+os atacantes já tinham trocado cerca de US$ 786 milhões em stablecoins por coisas que ninguém consegue congelar.
+
+74
+00:03:44,518 --> 00:03:48,648
+No total, US$ 2,85 bilhões foram congelados ou interceptados.
+
+75
+00:03:48,648 --> 00:03:49,703
+Quase a metade.
+
+76
+00:03:50,063 --> 00:03:54,111
+A cofundadora da Binance, Yi He, publicou a frase de que o mercado precisava.
+
+77
+00:03:54,111 --> 00:03:55,396
+Os fundos dos usuários estão seguros.
+
+78
+00:03:55,396 --> 00:03:57,837
+A Binance vai cobrir todas as perdas do ataque.
+
+79
+00:03:58,197 --> 00:04:02,720
+Em dois dias, a Binance disse ter reposto 98% das moedas que faltavam,
+
+80
+00:04:02,720 --> 00:04:04,121
+do próprio bolso.
+
+81
+00:04:04,481 --> 00:04:07,131
+Dois dias depois, o FBI apontou os ladrões.
+
+82
+00:04:07,131 --> 00:04:08,455
+Coreia do Norte, disse.
+
+83
+00:04:08,455 --> 00:04:10,348
+Uma unidade que ele chama de TraderTraitor.
+
+84
+00:04:10,708 --> 00:04:13,141
+Publicou mais de 600 endereços de carteira
+
+85
+00:04:13,141 --> 00:04:16,349
+e pediu a todas as empresas de cripto do mundo que os bloqueassem.
+
+86
+00:04:16,709 --> 00:04:18,397
+A outra metade já estava em fuga.
+
+87
+00:04:20,897 --> 00:04:22,366
+Seis horas depois do roubo,
+
+88
+00:04:22,366 --> 00:04:26,096
+uma única carteira na rede Tron começou a pagar quantias minúsculas.
+
+89
+00:04:26,096 --> 00:04:28,074
+Para centenas de endereços novinhos.
+
+90
+00:04:28,434 --> 00:04:32,250
+Depois milhares. Cerca de 7.700 no fim.
+
+91
+00:04:32,610 --> 00:04:35,702
+No pico, enviava uma transação a cada 3 segundos.
+
+92
+00:04:35,702 --> 00:04:36,490
+Durante dois dias.
+
+93
+00:04:36,850 --> 00:04:40,872
+De lá, o dinheiro passou para outras blockchains por pontes.
+
+94
+00:04:40,872 --> 00:04:42,388
+Seis delas, em 2,5 horas.
+
+95
+00:04:42,748 --> 00:04:47,072
+Uma ponte trava moedas numa blockchain e entrega moedas equivalentes em outra.
+
+96
+00:04:47,072 --> 00:04:50,793
+Para quem segue a trilha, o dinheiro de repente muda de idioma.
+
+97
+00:04:51,153 --> 00:04:54,328
+O XRP saiu por um serviço de troca chamado THORChain,
+
+98
+00:04:54,328 --> 00:04:56,110
+até o THORChain começar a interrompê-lo várias vezes.
+
+99
+00:04:56,470 --> 00:04:59,687
+O Solana foi vendido, passou por uma ponte e virou bitcoin.
+
+100
+00:04:59,687 --> 00:05:01,712
+Parte do ether foi para o Tornado Cash.
+
+101
+00:05:02,072 --> 00:05:05,954
+Um serviço de privacidade chamado Privacy Cash recebeu quase US$ 7 milhões
+
+102
+00:05:05,954 --> 00:05:08,380
+e depois fechou as portas para novos depósitos.
+
+103
+00:05:08,740 --> 00:05:11,026
+Então, por um tempo, ficou tudo quieto.
+
+104
+00:05:11,386 --> 00:05:13,734
+Em 17 de novembro, acordou.
+
+105
+00:05:13,734 --> 00:05:17,648
+Em quatro manhãs, quase 500.000 ether se moveram.
+
+106
+00:05:17,648 --> 00:05:19,301
+Cerca de US$ 860 milhões.
+
+107
+00:05:19,661 --> 00:05:21,746
+Sempre em lotes de 12.000.
+
+108
+00:05:21,746 --> 00:05:24,129
+Sempre na mesma janela da manhã.
+
+109
+00:05:24,489 --> 00:05:26,446
+O ether foi trocado por bitcoin.
+
+110
+00:05:26,446 --> 00:05:28,458
+E o bitcoin entrou em coinjoins.
+
+111
+00:05:28,818 --> 00:05:29,483
+Por que bitcoin?
+
+112
+00:05:29,483 --> 00:05:33,472
+Porque, ao contrário de um dólar digital, não existe empresa que consiga congelá-lo.
+
+113
+00:05:33,832 --> 00:05:36,050
+Um coinjoin é uma grande transação compartilhada.
+
+114
+00:05:36,050 --> 00:05:39,007
+Centenas de pessoas colocam moedas e tiram moedas.
+
+115
+00:05:39,007 --> 00:05:41,680
+Depois, ninguém consegue dizer qual moeda é de quem.
+
+116
+00:05:42,040 --> 00:05:47,817
+Até meados de dezembro, pelo menos 14.300 bitcoin deste roubo tinham passado por eles.
+
+117
+00:05:47,817 --> 00:05:49,206
+Cerca de US$ 830 milhões.
+
+118
+00:05:49,566 --> 00:05:54,205
+Os analistas de blockchain da Elliptic contaram mais de 27.000 carteiras,
+
+119
+00:05:54,205 --> 00:05:57,499
+em 16 blockchains, e cerca de 90.000 transações.
+
+120
+00:05:57,859 --> 00:06:01,494
+Na Tron, cada dólar foi movido cerca de 9 vezes.
+
+121
+00:06:01,854 --> 00:06:08,001
+E cerca de US$ 16 milhões caíram em carteiras que também guardavam dinheiro de outro roubo a uma corretora neste ano.
+
+122
+00:06:08,001 --> 00:06:08,995
+O ataque à Bitget.
+
+123
+00:06:11,495 --> 00:06:14,319
+Em dezembro, as vendas aceleraram.
+
+124
+00:06:14,679 --> 00:06:18,233
+Uma carteira vendeu 17.000 ether em um dia.
+
+125
+00:06:18,233 --> 00:06:20,571
+Depois 12.000. Depois 26.000.
+
+126
+00:06:20,571 --> 00:06:22,815
+US$ 38 milhões em 24 horas.
+
+127
+00:06:23,175 --> 00:06:25,156
+Cada lote seguiu o mesmo caminho.
+
+128
+00:06:25,156 --> 00:06:27,776
+Ether em dólares. Dólares em bitcoin.
+
+129
+00:06:27,776 --> 00:06:29,310
+Bitcoin em um coinjoin.
+
+130
+00:06:29,670 --> 00:06:34,468
+Em 15 de dezembro, aquela carteira ainda tinha mais de 150.000 ether.
+
+131
+00:06:34,828 --> 00:06:37,172
+E então vem a parte mais estranha.
+
+132
+00:06:37,532 --> 00:06:41,010
+Os 18.270 bitcoin levados na primeira noite,
+
+133
+00:06:41,010 --> 00:06:45,041
+que valiam cerca de US$ 1,5 bilhão naquele dia, não se moveram.
+
+134
+00:06:45,041 --> 00:06:45,752
+Nem uma vez.
+
+135
+00:06:46,112 --> 00:06:49,387
+Estão em 19 endereços que o mundo inteiro está vigiando.
+
+136
+00:06:49,747 --> 00:06:53,442
+Se eles se moverem, toda corretora que trabalha com a lista do FBI vai ver.
+
+137
+00:06:53,802 --> 00:06:56,182
+Até onde se vê na blockchain,
+
+138
+00:06:56,182 --> 00:06:59,005
+nenhum dinheiro teve o saque confirmado.
+
+139
+00:06:59,005 --> 00:06:59,448
+Ainda não.
+
+140
+00:06:59,808 --> 00:07:03,751
+A Chainalysis espera que o saque se estenda bem adiante em 2027.
+
+141
+00:07:04,111 --> 00:07:10,148
+Em 2025, stablecoins roubadas ficavam mais de um dia em carteiras ligadas à Coreia do Norte antes de se mover.
+
+142
+00:07:10,148 --> 00:07:13,563
+Este ano, diz a Chainalysis, a média foi de 29 minutos.
+
+143
+00:07:13,923 --> 00:07:18,456
+A conta deles para o ano todo: mais de US$ 10 bilhões roubados em cripto.
+
+144
+00:07:18,456 --> 00:07:21,073
+Cerca de dois terços nesta única noite.
+
+145
+00:07:21,433 --> 00:07:24,810
+E a Coreia do Norte, dizem, está por trás de uns US$ 8 bilhões disso.
+
+146
+00:07:25,170 --> 00:07:27,498
+Os clientes da Binance foram totalmente ressarcidos.
+
+147
+00:07:27,498 --> 00:07:30,601
+Até 26 de novembro, todos os saques estavam abertos de novo.
+
+148
+00:07:30,961 --> 00:07:34,687
+A conta foi paga pela própria Binance, com suas reservas.
+
+149
+00:07:38,587 --> 00:07:41,026
+Então, para onde foram os US$ 6,3 bilhões?
+
+150
+00:07:41,386 --> 00:07:43,566
+Quase metade foi congelada em poucas horas.
+
+151
+00:07:43,926 --> 00:07:46,303
+Uma pilha de bitcoin está parada, esperando.
+
+152
+00:07:46,663 --> 00:07:49,194
+E o resto passou por milhares de carteiras,
+
+153
+00:07:49,194 --> 00:07:52,480
+algumas pontes e um misturador que nunca pergunta de quem é o dinheiro.
+
+154
+00:07:52,840 --> 00:07:54,367
+Nada disso precisou de um milagre.
+
+155
+00:07:54,367 --> 00:07:55,730
+Nenhuma blockchain foi quebrada.
+
+156
+00:07:55,730 --> 00:07:59,547
+O que se quebrou foi a confiança de uma pessoa num estranho que lhe ofereceu um emprego.
+
+157
+00:07:59,907 --> 00:08:03,541
+Tudo começou com uma entrevista de emprego e um teste rodado no computador errado.
+
+158
+00:08:03,901 --> 00:08:05,033
+Este é o Siphon Files.
+
+159
+00:08:05,033 --> 00:08:08,053
+Cada afirmação deste vídeo tem a fonte na descrição.
