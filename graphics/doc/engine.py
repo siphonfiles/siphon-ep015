@@ -214,6 +214,21 @@ elif THEME == "ep014":
     SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
 
 
+# SIPHON_THEME=ep015 (Binance hack, "where did the $6.3 billion go"): blue-black background, amber-gold accent,
+# warm paper white, red only for the theft; backdrop: one point of light that keeps splitting into a faint fan of
+# wallets drifting to the right (the laundering), plus a slow ledger rule. Inter / JetBrains Mono / Noto Serif.
+elif THEME == "ep015":
+    BG = (0x0C / 255, 0x0F / 255, 0x15 / 255)
+    AMBER = (0xE8 / 255, 0xA3 / 255, 0x3D / 255)
+    INK = (0xF1 / 255, 0xEE / 255, 0xE8 / 255)
+    GREY = (0x8F / 255, 0x96 / 255, 0xA0 / 255)
+    DIM = (0x1A / 255, 0x1E / 255, 0x26 / 255)
+    RED = (0xE2 / 255, 0x46 / 255, 0x3F / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Inter")
+    MONO = os.environ.get("SIPHON_MONO", "JetBrains Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -839,6 +854,36 @@ def backdrop_orderbook(ctx, t):
     ctx.restore()
 
 
+def backdrop_fanout(ctx, t):
+    """ep015 backdrop: a faint point on the left keeps splitting into a fan of wallets drifting right."""
+    import random as _r
+    ctx.save()
+    rnd = _r.Random(15)
+    pts = [(rnd.uniform(0, 1), rnd.uniform(-1, 1), rnd.uniform(0.3, 1.0)) for _ in range(140)]
+    ox, oy = 120, H * 0.5
+    for k, (u0, v, s0) in enumerate(pts):
+        u = (u0 + t * 0.012 * s0) % 1.0
+        x = ox + u * (W - 260)
+        y = oy + v * (40 + u * 430)
+        al = 0.07 * (1 - u) + 0.015
+        ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], al)
+        ctx.arc(x, y, 1.6 + 1.6 * (1 - u), 0, 2 * math.pi)
+        ctx.fill()
+        if k % 7 == 0:
+            ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], al * 0.35)
+            ctx.set_line_width(1)
+            ctx.move_to(ox, oy)
+            ctx.line_to(x, y)
+            ctx.stroke()
+    ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.05 + 0.02 * math.sin(t * 0.9))
+    ctx.arc(ox, oy, 4, 0, 2 * math.pi)
+    ctx.fill()
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.06)
+    ctx.rectangle(0, H - 64, W, 1.5)
+    ctx.fill()
+    ctx.restore()
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -875,6 +920,8 @@ def _render_frame(i):
         backdrop_statements(ctx, t)
     elif THEME == "ep014":
         backdrop_orderbook(ctx, t)
+    elif THEME == "ep015":
+        backdrop_fanout(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
