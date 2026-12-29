@@ -7,7 +7,7 @@ Chapters
 3:10 The race against the freeze
 4:18 The laundry
 6:09 What's left
-7:35 Status as of December 2026
+7:33 Status as of December 2026
 
 Sources
 [S1] Binance, "29 October 2026 Binance Security Incident: Initial Findings and Response Update": binance.com/en/blog/community/3229153443759566763
