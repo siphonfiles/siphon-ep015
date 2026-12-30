@@ -22,6 +22,7 @@ where_now       where the money is, as of December 2026
 laptop_finale   a laptop light that goes out; one sentence stays
 """
 import math
+import cairo
 import random
 
 from engine import (W, H, AMBER, INK, GREY, DIM, RED, BG, MONO, HEAD,
@@ -430,17 +431,46 @@ def where_now(ctx, t, d, source=None):
 def laptop_finale(ctx, t, d, line="It began with a job interview.", source=None):
     a = fade_io(t, d, 0.3, 0.8)
     u = ease_in_out(clamp(t / max(d, 0.5)))
-    g = 1 - u
-    # a laptop outline whose screen light fades
-    rgba(ctx, AMBER, a * (0.10 + 0.45 * g))
-    ctx.rectangle(W / 2 - 300, 260, 600, 360)
+    g = 1 - u                      # the screen light dies away
+    cx, top, sw, sh = W / 2, 250, 640, 400
+    # soft glow of the screen on the dark
+    gr = cairo.RadialGradient(cx, top + sh / 2, 40, cx, top + sh / 2, 560)
+    gr.add_color_stop_rgba(0, AMBER[0], AMBER[1], AMBER[2], 0.16 * a * g)
+    gr.add_color_stop_rgba(1, AMBER[0], AMBER[1], AMBER[2], 0)
+    ctx.set_source(gr)
+    ctx.rectangle(0, 0, W, H)
     ctx.fill()
-    rgba(ctx, INK, a * 0.5)
-    ctx.set_line_width(4)
-    ctx.rectangle(W / 2 - 300, 260, 600, 360)
-    ctx.stroke()
-    ctx.move_to(W / 2 - 380, 650)
-    ctx.line_to(W / 2 + 380, 650)
+    # lid: bezel + screen
+    rgba(ctx, (0.10, 0.11, 0.13), a)
+    rrect(ctx, cx - sw / 2 - 18, top - 18, sw + 36, sh + 36, 18)
+    ctx.fill()
+    rgba(ctx, (0.05, 0.06, 0.07), a)
+    ctx.rectangle(cx - sw / 2, top, sw, sh)
+    ctx.fill()
+    # terminal lines on the screen, typed one by one, fading with the light
+    lines = ["$ git clone interview-task", "$ cd interview-task", "$ ./setup.sh", "installing dependencies...", "done."]
+    for k, ln in enumerate(lines):
+        pk = prog(t, 0.2 + k * 0.35, 0.3)
+        if pk <= 0:
+            continue
+        n = int(len(ln) * pk)
+        text(ctx, ln[:n], cx - sw / 2 + 36, top + 60 + k * 48, AMBER if k == 2 else GREY, a * (0.35 + 0.65 * g), face=MONO, size=26)
+    if int(t * 2) % 2 == 0:
+        rgba(ctx, AMBER, a * g)
+        ctx.rectangle(cx - sw / 2 + 36, top + 60 + 5 * 48 - 22, 14, 26)
+        ctx.fill()
+    # base / keyboard deck
+    rgba(ctx, (0.14, 0.15, 0.17), a)
+    ctx.move_to(cx - sw / 2 - 70, top + sh + 40)
+    ctx.line_to(cx + sw / 2 + 70, top + sh + 40)
+    ctx.line_to(cx + sw / 2 + 20, top + sh + 22)
+    ctx.line_to(cx - sw / 2 - 20, top + sh + 22)
+    ctx.close_path()
+    ctx.fill()
+    rgba(ctx, INK, a * 0.25)
+    ctx.set_line_width(2)
+    ctx.move_to(cx - sw / 2 - 70, top + sh + 40)
+    ctx.line_to(cx + sw / 2 + 70, top + sh + 40)
     ctx.stroke()
     p = ease_out(prog(t, 0.8, 0.8))
     text(ctx, line, W / 2, 850, INK, a * p, align="center", face=HEAD, size=70, bold=True)

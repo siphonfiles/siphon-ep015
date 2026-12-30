@@ -605,13 +605,13 @@ def count_up(ctx, t, d, value, prefix="$", suffix="M", caption="", count_for=1.0
         ctx.rectangle(200, H / 2 + 90, 520 * q, 6)
         ctx.fill()
         _label(ctx, caption, 200, H / 2 + 160, a, GREY, 28)
-    elif v == 4:     # caption column on the left, the number on the right, a cream rule between
+    elif v == 4:     # caption lines stacked above a cream rule, the number under them (no overlap at any width)
         for j, ln in enumerate(caption.split(" · ")):
-            _label(ctx, ln, 200, H / 2 - 60 + j * 44, a, GREY if j else AMBER, 26, maxw=720)
+            _label(ctx, ln, 200, H / 2 - 200 + j * 44, a, GREY if j else AMBER, 26, maxw=1400)
         rgba(ctx, INK, a * 0.4)
-        ctx.rectangle(200, H / 2 + 60, 620 * q, 3)
+        ctx.rectangle(200, H / 2 - 110, 620 * q, 3)
         ctx.fill()
-        text(ctx, s, W - 180, H / 2 + 80, col, a, align="right", face=MONO, size=190)
+        text(ctx, s, 200, H / 2 + 100, col, a, face=MONO, size=190)
     elif v == 3:     # the number over a crowd of small investors
         text(ctx, s, W / 2, 380, col, a, align="center", face=MONO, size=170)
         _label(ctx, caption, W / 2, 470, a, GREY, 26, "center")
