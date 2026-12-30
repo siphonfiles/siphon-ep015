@@ -1,0 +1,32 @@
+{
+ "photo": "assets/commons/cz_websummit_2022.jpg",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "side": "right",
+ "dark": [
+  520,
+  860
+ ],
+ "maxw": 640,
+ "y": 70,
+ "bright": 1.05,
+ "lines": [
+  [
+   "BINANCE HACK",
+   "W",
+   120
+  ],
+  [
+   "$6.3 BILLION",
+   "R",
+   150
+  ],
+  [
+   "WHERE DID IT GO?",
+   "Y",
+   110
+  ]
+ ]
+}
